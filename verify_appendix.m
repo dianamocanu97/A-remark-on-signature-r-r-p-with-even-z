@@ -1,3 +1,5 @@
+//The following Magma code belongs to the proof of Corollary 1.5. It checks the assumptions of Theorem 1.4 for all primes 5<=r<=100000. 
+
 UpperBound := 100000;
 MatrixCheckThrough := 1000;
 F2 := GF(2);
