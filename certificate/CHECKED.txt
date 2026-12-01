@@ -1,0 +1,134 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+Final Lake build using the pinned package sources
+ℹ [1/555] Replayed Enumeration
+info: ././././Enumeration.lean:153:0: 'EvenZ.census_facts' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: ././././Enumeration.lean:154:0: 'EvenZ.example5' depends on axioms: [propext, Quot.sound]
+info: ././././Enumeration.lean:155:0: 'EvenZ.example29' depends on axioms: [propext, Quot.sound]
+info: ././././Enumeration.lean:156:0: 'EvenZ.finiteCheck_100000' depends on axioms: [propext, Lean.ofReduceBool]
+ℹ [2/555] Replayed EnumerationSpec
+info: ././././EnumerationSpec.lean:199:0: 'EvenZ.testGcd_defined' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././EnumerationSpec.lean:200:0: 'EvenZ.scan_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnumerationSpec.lean:201:0: 'EvenZ.primeTest_spec' depends on axioms: [propext, Quot.sound]
+info: ././././EnumerationSpec.lean:202:0: 'EvenZ.primitiveTwoTest_spec' depends on axioms: [propext, Quot.sound]
+info: ././././EnumerationSpec.lean:203:0: 'EvenZ.mem_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1010/1044] Replayed EnumerationMathlib
+info: ././././EnumerationMathlib.lean:45:0: 'EvenZ.accepted_card' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././EnumerationMathlib.lean:46:0: 'EvenZ.primeTest_iff_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnumerationMathlib.lean:47:0: 'EvenZ.primitiveTwoTest_iff_orderOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2642/2866] Replayed Polynomial
+info: ././././Polynomial.lean:173:0: 'FermatAudit.quotient_mul_bijective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:174:0: 'FermatAudit.davis_common_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:175:0: 'FermatAudit.davis_gcd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:176:0: 'FermatAudit.quotient_mul_range_is_shift_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:177:0: 'FermatAudit.quotient_mul_rank_add_gcd_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:178:0: 'FermatAudit.quotient_mul_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:179:0: 'FermatAudit.binary_cyclic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Polynomial.lean:180:0: 'FermatAudit.binary_cyclic_bijective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2643/2866] Replayed FromSignatures
+info: ././././FromSignatures.lean:110:0: 'EvenFermat.conjugatePrefixes_generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FromSignatures.lean:111:0: 'EvenFermat.quotientSignatureRank_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FromSignatures.lean:112:0: 'EvenFermat.signatureRank_shift_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FromSignatures.lean:113:0: 'EvenFermat.parityFromSignatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FromSignatures.lean:114:0: 'EvenFermat.fromSignatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2644/2866] Replayed Certificate
+info: ././././Certificate.lean:64:0: 'EvenFermat.conductors_card' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././Certificate.lean:65:0: 'EvenFermat.mem_conductors_iff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././Certificate.lean:66:0: 'EvenFermat.davis_gcd_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:67:0: 'EvenFermat.signature_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:68:0: 'EvenFermat.signedOrder_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:69:0: 'EvenFermat.primitiveTwo_permitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:70:0: 'EvenFermat.hypotheses_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:71:0: 'EvenZ.decode_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:72:0: 'EvenZ.testGcd_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Certificate.lean:73:0: 'EvenFermat.corollary15_conditional' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+ℹ [2646/2866] Replayed ActualCyclotomic
+info: ./././extension/ActualCyclotomic.lean:245:0: 'EvenFermat.Actual.U_sin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/ActualCyclotomic.lean:246:0: 'EvenFermat.Actual.sin_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/ActualCyclotomic.lean:247:0: 'EvenFermat.Actual.signature_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/ActualCyclotomic.lean:248:0: 'EvenFermat.Actual.actual_span_eq_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2647/2866] Replayed CyclicSpan
+info: ./././extension/CyclicSpan.lean:223:0: 'EvenFermat.Actual.threshold_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/CyclicSpan.lean:224:0: 'EvenFermat.Actual.actualSpan_map_eq_mulRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/CyclicSpan.lean:225:0: 'EvenFermat.Actual.actual_full_iff_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2648/2866] Replayed StandardGenerators
+info: ./././extension/StandardGenerators.lean:183:0: 'EvenFermat.Actual.residue_power_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/StandardGenerators.lean:184:0: 'EvenFermat.Actual.standard_span_eq_power_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2650/2866] Replayed RealEmbeddings
+info: ./././extension/RealEmbeddings.lean:284:0: 'EvenFermat.Actual.realEmbedding_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/RealEmbeddings.lean:285:0: 'EvenFermat.Actual.embeddingEnumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2651/2866] Replayed CircularUnits
+info: ./././extension/CircularUnits.lean:236:0: 'EvenFermat.Actual.circularValue_eq_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/CircularUnits.lean:237:0: 'EvenFermat.Actual.circularValue_inv_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/CircularUnits.lean:238:0: 'EvenFermat.Actual.circularSignatureRank_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2944/2954] Replayed NarrowClassGroup
+info: ./././extension/NarrowClassGroup.lean:102:0: 'EvenFermat.Actual.mem_totallyPositiveUnits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/NarrowClassGroup.lean:103:0: 'EvenFermat.Actual.narrowClassGroup_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/NarrowClassGroup.lean:104:0: 'EvenFermat.Actual.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2951/2954] Built CyclotomicDegree
+info: ./././extension/CyclotomicDegree.lean:102:0: 'EvenFermat.Actual.realCyclotomic_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2952/2954] Built Inertness
+info: ./././extension/Inertness.lean:327:0: 'EvenFermat.Actual.twoInert_of_primitiveTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/Inertness.lean:328:0: 'EvenFermat.Actual.twoInert_iff_primitiveTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2953/2954] Built CyclotomicCertificate
+info: ./././extension/CyclotomicCertificate.lean:46:0: 'EvenFermat.Actual.hypotheses_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/CyclotomicCertificate.lean:47:0: 'EvenFermat.Actual.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././extension/CyclotomicCertificate.lean:48:0: 'EvenFermat.Actual.corollary15' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Build completed successfully.
+
+Fresh run of the census in the same workspace
+ℹ [2939/2947] Built Enumeration
+info: ././././Enumeration.lean:153:0: 'EvenZ.census_facts' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: ././././Enumeration.lean:156:0: 'EvenZ.finiteCheck_100000' depends on axioms: [propext, Lean.ofReduceBool]
+
+Independent checks
+Verified generator spans, endpoint/complement, prefix differences, cyclic shifts and gcd ranks for 37 primes r<=500 with primitive 2.
+Even n: 19; odd n: 18.
+5 degree 0 gcd 1 S=0x2
+11 degree 0 gcd 1 S=0x1c
+13 degree 0 gcd 1 S=0x2c
+19 degree 0 gcd 1 S=0x1e8
+29 degree 3 gcd b S=0x2e98
+37 degree 0 gcd 1 S=0x2bcd0
+53 degree 0 gcd 1 S=0x291beb0
+59 degree 0 gcd 1 S=0x1d12df30
+61 degree 0 gcd 1 S=0x2f276a30
+67 degree 0 gcd 1 S=0x1fa566e20
+83 degree 0 gcd 1 S=0x1ec469d7ca0
+101 degree 0 gcd 1 S=0x2b72fa88699e0
+107 degree 0 gcd 1 S=0x1c65f3dd213560
+131 degree 0 gcd 1 S=0x1fc9637b457533840
+139 degree 0 gcd 1 S=0x1cd2a2e13bf5b19e40
+149 degree 0 gcd 1 S=0x28feb92a76622de1b40
+mod8=1 2384 0 0 0
+mod8=3 2408 1799 1588 211
+mod8=5 2399 1803 1572 231
+mod8=7 2399 0 0 0
+Even-popcount: 0, number of explicit rank checks: 37
+Published entries matched in order: 3160; first 5, last 99989.
+Standard circular generators through 500: 37 ranks agreed.
+Companion script's alternate matrix through 1000: 66 ranks agreed.
+
+SHA-256 of the checked source and data
+1d00ba4115bfab05161c5ac7ca3f8b40ce417c7d03c70012b358154d167523c9  ./Arithmetic.lean
+6698992b777b259cb8ab9349d9398d18a4713108c95544eaa7ad393c42d849bd  ./BitModel.lean
+a8f0814e50f02a2533d185ea6dff3869175dc6811b75486a424d21bf15bce4e4  ./Certificate.lean
+4cd089267d7814b8d23b9a7b98282af3712320d46d6d9fa1c757dbb895c7db91  ./Enumeration.lean
+f4d0c80c65172d48cff2d009223b1d042a6f6f387f3449e6e71b304a30b8b7df  ./EnumerationMathlib.lean
+7635832079ee2220c99b657d67767108c2dcb87b7924e9b459804b3371ba122f  ./EnumerationSpec.lean
+0f7909c3cc7e732d16d46eea4fa0553054c71cd803c42d2deae0605e81465447  ./FromSignatures.lean
+5b9ced437c2d0711e58683b80e7a5cbabf7d231ac8065b9be3994bb7f7d35af9  ./Packing.lean
+8b019d1859c7b27bd71156183591e1b65a37f3e583740a301a967d98980c7142  ./Polynomial.lean
+9ea0969963f5ff5e21f797f75c3f8254615ca00bf08d2c7fee03b33fbc641820  ./extension/ActualCyclotomic.lean
+245bd67b4fae4f97f0a2792e8b66ac842aeb49b51243306f7ef420d820f2b5a5  ./extension/CircularUnits.lean
+5adbacbad0e749a7b372bf32adb4cb0a6136e6be93360183eb0099bb35ff76e3  ./extension/CyclicSpan.lean
+743d7ca2d693fdc641bafe6737ad6f856d878712e6a3cd5b6dc374480a9f4cfa  ./extension/CyclotomicCertificate.lean
+f8f778f64cf109d7e88bc01084965510a9e1a36746163a14ddd6375df2639c00  ./extension/CyclotomicDegree.lean
+bc6c60d2e10b5b0c3503e2244e2bc37d5694c2e420528914b2001461642dacf5  ./extension/Inertness.lean
+7980b280db5fc6f37cd4b4dd6b057ff2803db634fc3c444913aeb92d72195991  ./extension/NarrowClassGroup.lean
+ad25591dc0116e5e58ce8a422ce4b1995e44f27f475c857e089973d672703601  ./extension/RealEmbeddings.lean
+738ac131b480dfb96f17c353742f0cf67a21a00a6b7a4758991ba610dae673d9  ./extension/StandardGenerators.lean
+3746d92cb06457e9ebf7654b3dfa84c7084812508813d06ea4baf6a86bb75eaf  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+c680f6b63856d6ce976e510290dc3ce841de38b3418f275510ed7572519ba375  lake-manifest.json
+d89dcda913fcff7dff263e83f5c75cbd5ac612d2911b487699eb66a7595d46cc  complete_set_r.txt

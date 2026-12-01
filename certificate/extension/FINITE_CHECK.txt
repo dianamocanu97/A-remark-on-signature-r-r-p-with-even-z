@@ -1,0 +1,2 @@
+Verified generator spans, endpoint/complement, prefix differences, cyclic shifts and gcd ranks for 37 primes r<=500 with primitive 2.
+Even n: 19; odd n: 18.

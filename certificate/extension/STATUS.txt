@@ -1,0 +1,8 @@
+The extension is part of the checked Lake target CyclotomicCertificate.
+See ../CHECKED.txt for its build transcript and axiom inventory.
+
+Lemma 2.1 uses Dummit, Proposition 1 (4) iff (6), as an explicit input.
+Theorem 1.4 and the Diophantine part of Corollary 1.5 also use corrected
+Mocanu Corollary 7, arXiv:2212.10627v2, as an explicit input.
+The circular signature rank and the census of 3,160 conductors have
+no number theoretic theorem inputs beyond the pinned Mathlib dependencies.
